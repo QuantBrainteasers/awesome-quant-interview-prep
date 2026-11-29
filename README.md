@@ -1238,7 +1238,8 @@ Usually some combination of:
 - **Brainstellar** → puzzle bank  
 - **Jerry Qin** → probability prep  
 - **LeetCode** → coding  
-- **Zetamac** → mental math  
+- **Zetamac** → mental math
+- **[Priors](https://priorslab.com)** → timed quant games, probability puzzles and a nightly rated contest
 
 ---
 
