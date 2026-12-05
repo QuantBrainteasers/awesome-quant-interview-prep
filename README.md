@@ -336,6 +336,15 @@ Good complementary practice after the Green Book
 
 ---
 
+#### Jean Peyre — *Cracking the Finance Quant Interview: Hedge Fund Edition*
+
+Harder, hedge-fund style practice: 110+ questions with full solutions (probability brainteasers labelled by firm, stochastic calculus, finance, coding)
+
+**How to use it:** after the Green Book, when you target hedge funds and prop trading firms (Quant Researcher / Quant Trader)  
+👉 https://www.amazon.com/dp/B0HTSCQM85
+
+---
+
 ### 🎲 Probability & Core Prep
 
 #### Jane Street — Probability & Markets Guide  
