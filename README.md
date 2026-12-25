@@ -408,6 +408,13 @@ Good additional sources for realistic drills
 
 ---
 
+#### Math Games (z-ax.com)  
+👉 https://z-ax.com/mathgames/
+
+Free browser drill with 60-second rounds: addition, subtraction, multiplication tables, division, mixed, plus "True or False" and "Find the Sign" modes, three difficulty levels, best score kept per mode. Useful as a short warm-up between longer Zetamac sessions  
+
+---
+
 ### 💻 Programming
 
 #### LeetCode  
