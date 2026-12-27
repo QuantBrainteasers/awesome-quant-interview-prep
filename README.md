@@ -1239,6 +1239,7 @@ Usually some combination of:
 - **Jerry Qin** → probability prep  
 - **LeetCode** → coding  
 - **Zetamac** → mental math  
+- **Academic Quant** → [147 probability interview questions with worked solutions](https://academicquant.co.uk/quant-questions-probability), free to read  
 
 ---
 
